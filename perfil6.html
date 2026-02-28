@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Perfil de Erika Prisma Gomez Llanque</title>
+
+<style>
+body{
+    margin:0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg,#fbc2eb,#a6c1ee);
+    overflow-x:hidden;
+}
+
+/* Animación de entrada */
+.contenedor{
+    width:90%;
+    max-width:900px;
+    margin:40px auto;
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.3);
+    animation: aparecer 1.5s ease;
+}
+
+@keyframes aparecer{
+    from{opacity:0; transform:translateY(40px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+h1{
+    text-align:center;
+    font-size:42px;
+    color:#ff4fa3;
+    animation: brillo 2s infinite alternate;
+}
+
+@keyframes brillo{
+    from{color:#ff4fa3;}
+    to{color:#d63384;}
+}
+
+h2{
+    color:#ff4fa3;
+}
+
+.foto-perfil{
+    display:block;
+    margin:auto;
+    width:220px;
+    height:220px;
+    object-fit:cover;
+    border-radius:50%;
+    border:6px solid pink;
+    transition:0.4s;
+}
+
+.foto-perfil:hover{
+    transform:scale(1.05) rotate(3deg);
+}
+
+.foto-colegio{
+    width:100%;
+    max-width:450px;
+    display:block;
+    margin:auto;
+    border-radius:15px;
+    margin-top:10px;
+    transition:0.4s;
+}
+
+.foto-colegio:hover{
+    transform:scale(1.03);
+}
+
+.cuadro{
+    background:#ffe6f2;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    margin-top:20px;
+    transition:0.3s;
+}
+
+.cuadro:hover{
+    transform:scale(1.02);
+}
+
+button{
+    padding:12px 18px;
+    border:none;
+    border-radius:10px;
+    background:#ff4fa3;
+    color:white;
+    cursor:pointer;
+    margin-top:15px;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.1);
+    background:#d63384;
+}
+
+.oculto{
+    display:none;
+}
+
+/* Chispas */
+.chispa{
+    position:fixed;
+    width:6px;
+    height:6px;
+    background:gold;
+    border-radius:50%;
+    animation: caer 2s linear forwards;
+}
+
+@keyframes caer{
+    from{transform:translateY(-20px); opacity:1;}
+    to{transform:translateY(100vh); opacity:0;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="contenedor">
+
+
+<img src="erika.png" style="width:300px;height:360px;" class="foto-perfil">
+
+<h1>Erika Prisma Gomez Llanque</h1>
+
+<hr>
+
+<h2>🏫 Mi Colegio</h2>
+<p>
+Estudio en el colegio <strong>Domingo Savio</strong> desde kínder hasta la promoción. 
+A lo largo de todos estos años, el colegio se convirtió en un lugar fundamental en mi vida. 
+Allí aprendí no solo materias académicas, sino también valores como la responsabilidad, 
+el respeto y la perseverancia. Cada etapa, desde mis primeros días en kínder 
+hasta mi último año, fue construyendo la persona que soy hoy. 
+En sus aulas crecí, enfrenté desafíos, hice amistades y descubrí mis intereses. 
+Mi colegio ha sido testigo de mi esfuerzo constante y de mis metas a futuro.
+</p>
+
+<img src="colegio.png" class="foto-colegio">
+
+<div class="cuadro">
+<h3>📌 Información Sobre Mi</h3>
+<p><strong>Celular:</strong> 68625020</p>
+<p><strong>Dirección:</strong> Alto Paraíso</p>
+<p><strong>Idioma:</strong> Inglés nivel básico (estudié en el CBA por un tiempo)</p>
+<p>
+Vivo en la zona de Alto Paraíso, lo que me permitió mantener constancia 
+en mis estudios y organizar mejor mi tiempo. Me considero una persona 
+comprometida con mis metas y con deseos de superación.
+</p>
+</div>
+
+<hr>
+
+<h2>💖 Mi Historia</h2>
+
+<p>
+Nací en La Paz y parte de mi infancia la viví allí junto a mi familia. 
+Con el tiempo me trasladé aquí y actualmente vivo con mis padres, 
+quienes siempre me apoyan en cada decisión que tomo. 
+Adaptarme a nuevos lugares no fue sencillo, pero me ayudó a crecer 
+y a desarrollar fortaleza emocional.
+</p>
+
+<p>
+Soy una persona tranquila, observadora y perseverante. 
+Me gusta leer porque me permite aprender y reflexionar, 
+también disfruto pintar y dibujar como una forma de expresar mi creatividad. 
+Me gusta todas las comidas bolivianas, y las musicas que escucho mas son folcloricas.
+Siempre he sentido curiosidad por entender cómo funcionan las cosas.
+
+</p>
+
+<p>
+Descubrí mi interés por la tecnología. Me sorprendió cómo una simple línea de código 
+puede convertirse en algo útil y funcional. 
+Me gustan los retos y no me rindo fácilmente cuando algo es difícil. 
+Sueño con construir un futuro profesional estable, 
+seguir aprendiendo y demostrarme que soy capaz de lograr mis objetivos.
+</p>
+
+<button onclick="mostrarEnsayo()">📄 Ver Ensayo</button>
+
+<div id="ensayo" class="oculto">
+
+<h2>💻 ¿Por qué elegí Ingeniería en Ciencias de la Computación?</h2>
+
+<p>
+Elegí la carrera de Ingeniería en Ciencias de la Computación porque descubrí 
+que la programación no solo es una materia, sino una pasión. 
+Desde que tuve mi primer acercamiento al código sentí curiosidad 
+por entender cómo funcionan los sistemas y las aplicaciones que usamos a diario.
+</p>
+
+<p>
+Me motivó el hecho de que esta carrera permite crear soluciones reales. 
+Saber que a través del conocimiento puedo desarrollar programas, 
+páginas web o sistemas que ayuden a otras personas me parece algo muy valioso.
+</p>
+
+<p>
+También influyó en mi decisión el deseo de superarme constantemente. 
+La tecnología evoluciona todos los días y eso significa que nunca se deja de aprender. 
+Esa idea me inspira, porque quiero una profesión donde siempre exista 
+la oportunidad de crecer y mejorar.
+</p>
+
+<p>
+Sé que Ingeniería en Ciencias de la Computación es una carrera exigente 
+que requiere disciplina, lógica y dedicación. 
+Sin embargo, me gustan los desafíos porque me ayudan a fortalecer mi carácter. 
+Cada error en programación se convierte en una lección 
+y cada problema resuelto es una satisfacción personal.
+</p>
+
+<p>
+Además, esta carrera representa independencia y estabilidad profesional. 
+Quiero construir un futuro en el que pueda sentirme orgullosa de mis logros, 
+aportar algo positivo a la sociedad y demostrar que con esfuerzo 
+y perseverancia se pueden alcanzar grandes metas.
+</p>
+
+<p>
+Mi motivación principal es mi pasión por la tecnología y mi deseo 
+de convertirme en una profesional preparada y capaz. 
+Estoy dispuesta a esforzarme, aprender de mis errores 
+y dar lo mejor de mí para alcanzar mis objetivos en esta carrera.
+</p>
+
+</div>
+
+</div>
+
+<script>
+function mostrarEnsayo(){
+    document.getElementById("ensayo").classList.toggle("oculto");
+}
+
+/* Chispas al cargar */
+for(let i=0;i<60;i++){
+    let chispa=document.createElement("div");
+    chispa.className="chispa";
+    chispa.style.left=Math.random()*100+"vw";
+    chispa.style.animationDuration=(1+Math.random()*2)+"s";
+    document.body.appendChild(chispa);
+}
+</script>
+
+</body>
+</html>
